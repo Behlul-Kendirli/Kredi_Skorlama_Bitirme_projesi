@@ -1,0 +1,550 @@
+{
+ "veri_kalitesi": {
+  "n_raw": 150000,
+  "default_rate": 0.06684,
+  "missing_income": 29731,
+  "missing_dependents": 3924,
+  "n_age_zero": 1,
+  "n_code_96_98": 269,
+  "default_rate_code_96_98": 0.5464684014869888,
+  "n_util_gt1": 3321,
+  "n_duplicates": 609
+ },
+ "n_egitim": 104999,
+ "n_test": 45000,
+ "temerrut_egitim": 0.06683873179744569,
+ "temerrut_test": 0.06684444444444444,
+ "on_isleme": {
+  "gelir_medyan": 5400.0,
+  "kirpma": {
+   "Kredi kullanım oranı": 1.092958013280001,
+   "Borç oranı": 4983.0,
+   "Aylık gelir": 25000.0
+  }
+ },
+ "IV": {
+  "Kredi kullanım oranı": 1.1083418895141262,
+  "90+ gün gecikme": 0.8863720406033447,
+  "30-59 gün gecikme": 0.7361577293761581,
+  "60-89 gün gecikme": 0.5999251933916662,
+  "Yaş": 0.24142968668891357,
+  "Borç oranı": 0.07629107584582187,
+  "Aylık gelir": 0.06755031247451274,
+  "Açık kredi sayısı": 0.06660598913158841,
+  "Gayrimenkul kredisi": 0.05600359425566302,
+  "Bakmakla yükümlü kişi": 0.03288741847913913,
+  "Gelir bilgisi yok": 0.009785289743816965
+ },
+ "woe_kullanim": [
+  {
+   "alt": -Infinity,
+   "üst": 0.0029,
+   "n": 10500,
+   "temerrüt_oranı": 0.0247,
+   "WoE": 1.0398
+  },
+  {
+   "alt": 0.0029,
+   "üst": 0.0192,
+   "n": 10500,
+   "temerrüt_oranı": 0.014,
+   "WoE": 1.6156
+  },
+  {
+   "alt": 0.0192,
+   "üst": 0.0433,
+   "n": 10500,
+   "temerrüt_oranı": 0.0147,
+   "WoE": 1.5686
+  },
+  {
+   "alt": 0.0433,
+   "üst": 0.0829,
+   "n": 10500,
+   "temerrüt_oranı": 0.0199,
+   "WoE": 1.2587
+  },
+  {
+   "alt": 0.0829,
+   "üst": 0.1539,
+   "n": 10500,
+   "temerrüt_oranı": 0.0231,
+   "WoE": 1.105
+  },
+  {
+   "alt": 0.1539,
+   "üst": 0.2729,
+   "n": 10499,
+   "temerrüt_oranı": 0.0328,
+   "WoE": 0.748
+  },
+  {
+   "alt": 0.2729,
+   "üst": 0.4452,
+   "n": 10500,
+   "temerrüt_oranı": 0.0524,
+   "WoE": 0.2589
+  },
+  {
+   "alt": 0.4452,
+   "üst": 0.7003,
+   "n": 10500,
+   "temerrüt_oranı": 0.0903,
+   "WoE": -0.326
+  },
+  {
+   "alt": 0.7003,
+   "üst": 0.9811,
+   "n": 10500,
+   "temerrüt_oranı": 0.1646,
+   "WoE": -1.0113
+  },
+  {
+   "alt": 0.9811,
+   "üst": Infinity,
+   "n": 10500,
+   "temerrüt_oranı": 0.232,
+   "WoE": -1.4387
+  }
+ ],
+ "woe_90": [
+  {
+   "alt": -Infinity,
+   "üst": 0.0,
+   "n": 99093,
+   "temerrüt_oranı": 0.046,
+   "WoE": 0.3959
+  },
+  {
+   "alt": 0.0,
+   "üst": 1.0,
+   "n": 3738,
+   "temerrüt_oranı": 0.3373,
+   "WoE": -1.9611
+  },
+  {
+   "alt": 1.0,
+   "üst": Infinity,
+   "n": 2168,
+   "temerrüt_oranı": 0.553,
+   "WoE": -2.849
+  }
+ ],
+ "katsayi_woe_tum": {
+  "Kredi kullanım oranı": -0.6187,
+  "Yaş": -0.3875,
+  "30-59 gün gecikme": -0.5091,
+  "Borç oranı": -0.8109,
+  "Aylık gelir": -0.1501,
+  "Açık kredi sayısı": 0.1114,
+  "90+ gün gecikme": -0.5302,
+  "Gayrimenkul kredisi": -0.5466,
+  "60-89 gün gecikme": -0.3828,
+  "Bakmakla yükümlü kişi": -0.3178,
+  "Gelir bilgisi yok": 0.371
+ },
+ "woe_korelasyon_acik_kredi": {
+  "Kredi kullanım oranı": 0.21,
+  "Yaş": 0.05,
+  "30-59 gün gecikme": -0.017,
+  "Borç oranı": -0.097,
+  "Aylık gelir": 0.152,
+  "Açık kredi sayısı": 1.0,
+  "90+ gün gecikme": 0.145,
+  "Gayrimenkul kredisi": 0.279,
+  "60-89 gün gecikme": 0.051,
+  "Bakmakla yükümlü kişi": -0.102,
+  "Gelir bilgisi yok": -0.099
+ },
+ "woe_korelasyon_gelir_yok": {
+  "Kredi kullanım oranı": 0.066,
+  "Yaş": 0.139,
+  "30-59 gün gecikme": 0.048,
+  "Borç oranı": 0.36,
+  "Aylık gelir": 0.082,
+  "Açık kredi sayısı": -0.099,
+  "90+ gün gecikme": 0.001,
+  "Gayrimenkul kredisi": -0.032,
+  "60-89 gün gecikme": 0.013,
+  "Bakmakla yükümlü kişi": 0.238,
+  "Gelir bilgisi yok": 1.0
+ },
+ "elenen_degiskenler": [
+  [
+   "Gelir bilgisi yok",
+   "IV < 0.02"
+  ],
+  [
+   "Açık kredi sayısı",
+   "ters işaret (β = 0.072)"
+  ]
+ ],
+ "secilen_degiskenler": [
+  "Kredi kullanım oranı",
+  "Yaş",
+  "30-59 gün gecikme",
+  "Borç oranı",
+  "Aylık gelir",
+  "90+ gün gecikme",
+  "Gayrimenkul kredisi",
+  "60-89 gün gecikme",
+  "Bakmakla yükümlü kişi"
+ ],
+ "egitim_suresi_sn": 3.8382318019866943,
+ "cv_auc": {
+  "ham": {
+   "0.001": 0.8429057001635345,
+   "0.01": 0.8406178133795171,
+   "0.1": 0.8402625807536446,
+   "1.0": 0.8402286826170048,
+   "10.0": 0.8402251561247173
+  },
+  "woe": {
+   "0.001": 0.8540612537845295,
+   "0.01": 0.8564749667260643,
+   "0.1": 0.8565650563194325,
+   "1.0": 0.8564821707852112,
+   "10.0": 0.8564658737938068
+  },
+  "C_ham": 0.001,
+  "C_woe": 0.1
+ },
+ "basarim": {
+  "Ham değişkenli LR": {
+   "AUC": 0.8453695460736188,
+   "Gini": 0.6907390921472376,
+   "KS": 0.5262630445312786,
+   "Brier": 0.051753362510910846,
+   "esik": 0.07255151275019814,
+   "duyarlilik": 0.7430186170212766,
+   "ozgulluk": 0.7832444275100019,
+   "kesinlik": 0.1971421010849431,
+   "TN": 32890,
+   "FP": 9102,
+   "FN": 773,
+   "TP": 2235
+  },
+  "WoE-LR (tüm değişkenler)": {
+   "AUC": 0.8579683277121174,
+   "Gini": 0.7159366554242348,
+   "KS": 0.5617146427080335,
+   "Brier": 0.050211869264887264,
+   "esik": 0.06882955965456698,
+   "duyarlilik": 0.7539893617021277,
+   "ozgulluk": 0.8077252810059059,
+   "kesinlik": 0.21929994198414232,
+   "TN": 33918,
+   "FP": 8074,
+   "FN": 740,
+   "TP": 2268
+  },
+  "WoE-LR (skor kartı)": {
+   "AUC": 0.8576531476803586,
+   "Gini": 0.7153062953607172,
+   "KS": 0.5626558047530837,
+   "Brier": 0.050245569770958266,
+   "esik": 0.06755307683623316,
+   "duyarlilik": 0.7579787234042553,
+   "ozgulluk": 0.8046770813488283,
+   "kesinlik": 0.21751574127074985,
+   "TN": 33790,
+   "FP": 8202,
+   "FN": 728,
+   "TP": 2280
+  }
+ },
+ "basarim_egitim": {
+  "Ham değişkenli LR": {
+   "AUC": 0.8426275337770063,
+   "Gini": 0.6852550675540126,
+   "KS": 0.5250912838153299,
+   "Brier": 0.051944163526245375,
+   "esik": 0.06250205584095454,
+   "duyarlilik": 0.7787118837275577,
+   "ozgulluk": 0.7463794000877721,
+   "kesinlik": 0.18027379185221837,
+   "TN": 73131,
+   "FP": 24850,
+   "FN": 1553,
+   "TP": 5465
+  },
+  "WoE-LR (skor kartı)": {
+   "AUC": 0.8568704749345251,
+   "Gini": 0.7137409498690501,
+   "KS": 0.5530023037454505,
+   "Brier": 0.05034953193890166,
+   "esik": 0.0648304543715946,
+   "duyarlilik": 0.7611855229410088,
+   "ozgulluk": 0.7918167808044416,
+   "kesinlik": 0.20753690753690754,
+   "TN": 77583,
+   "FP": 20398,
+   "FN": 1676,
+   "TP": 5342
+  }
+ },
+ "katsayi_ham": {
+  "Kredi kullanım oranı": 0.6745,
+  "Yaş": -0.2045,
+  "30-59 gün gecikme": 0.2853,
+  "Borç oranı": -0.0067,
+  "Aylık gelir": -0.0119,
+  "Açık kredi sayısı": 0.0931,
+  "90+ gün gecikme": 0.2912,
+  "Gayrimenkul kredisi": 0.0548,
+  "60-89 gün gecikme": 0.1132,
+  "Bakmakla yükümlü kişi": 0.0496,
+  "Gelir bilgisi yok": -0.0244
+ },
+ "odds_orani_ham": {
+  "Kredi kullanım oranı": 1.9631,
+  "Yaş": 0.8151,
+  "30-59 gün gecikme": 1.3302,
+  "Borç oranı": 0.9933,
+  "Aylık gelir": 0.9882,
+  "Açık kredi sayısı": 1.0976,
+  "90+ gün gecikme": 1.338,
+  "Gayrimenkul kredisi": 1.0563,
+  "60-89 gün gecikme": 1.1198,
+  "Bakmakla yükümlü kişi": 1.0509,
+  "Gelir bilgisi yok": 0.9759
+ },
+ "sabit_ham": -3.0858079522615434,
+ "katsayi_woe": {
+  "Kredi kullanım oranı": -0.6161,
+  "Yaş": -0.3788,
+  "30-59 gün gecikme": -0.5148,
+  "Borç oranı": -0.8081,
+  "Aylık gelir": -0.1281,
+  "90+ gün gecikme": -0.5259,
+  "Gayrimenkul kredisi": -0.5282,
+  "60-89 gün gecikme": -0.3831,
+  "Bakmakla yükümlü kişi": -0.2441
+ },
+ "sabit_woe": -2.606562057644868,
+ "istatistik_woe": {
+  "const": {
+   "beta": -2.6068531759605498,
+   "se": 0.015130790465436594,
+   "z": -172.28797014375482,
+   "p": 0.0
+  },
+  "Kredi kullanım oranı": {
+   "beta": -0.6136500073831834,
+   "se": 0.01477576567851466,
+   "z": -41.5308431884168,
+   "p": 0.0
+  },
+  "Yaş": {
+   "beta": -0.3866690073494068,
+   "se": 0.03286045216995372,
+   "z": -11.767002028747536,
+   "p": 5.77401612155611e-32
+  },
+  "30-59 gün gecikme": {
+   "beta": -0.5137803871308713,
+   "se": 0.015513691318434072,
+   "z": -33.117868377358654,
+   "p": 1.6438571301700432e-240
+  },
+  "Borç oranı": {
+   "beta": -0.8213241462110014,
+   "se": 0.050979212362727164,
+   "z": -16.110961863575252,
+   "p": 2.1367411629873684e-58
+  },
+  "Aylık gelir": {
+   "beta": -0.12655477956057007,
+   "se": 0.055833794604314715,
+   "z": -2.266634042293629,
+   "p": 0.023412590706968113
+  },
+  "90+ gün gecikme": {
+   "beta": -0.5263452834640229,
+   "se": 0.013510684712108374,
+   "z": -38.95770604374391,
+   "p": 0.0
+  },
+  "Gayrimenkul kredisi": {
+   "beta": -0.5544765076545067,
+   "se": 0.06257399488843077,
+   "z": -8.861133265394619,
+   "p": 7.920511710748797e-19
+  },
+  "60-89 gün gecikme": {
+   "beta": -0.38357333184440523,
+   "se": 0.016806098142296014,
+   "z": -22.823461376740614,
+   "p": 2.6821001627482403e-115
+  },
+  "Bakmakla yükümlü kişi": {
+   "beta": -0.2794129671638631,
+   "se": 0.07911904510590453,
+   "z": -3.5315513071455276,
+   "p": 0.00041312970740569303
+  }
+ },
+ "skor": {
+  "faktor": 28.85390081777927,
+  "ofset": 487.1228762045055,
+  "ort_iyi": 586.8107984162222,
+  "ort_kotu": 530.1857883012644,
+  "min": 414.3973282978743,
+  "maks": 633.7917505731392
+ },
+ "shap_ort_mutlak": {
+  "Kredi kullanım oranı": 0.5468,
+  "30-59 gün gecikme": 0.2408,
+  "Yaş": 0.177,
+  "Borç oranı": 0.1528,
+  "90+ gün gecikme": 0.1474,
+  "Gayrimenkul kredisi": 0.1228,
+  "60-89 gün gecikme": 0.0866,
+  "Bakmakla yükümlü kişi": 0.0399,
+  "Aylık gelir": 0.0271
+ },
+ "shap_kapali_form_vs_kutuphane": 0.0,
+ "shap_toplanabilirlik_hata": 1.7763568394002505e-15,
+ "shap_taban": -3.315527848559344,
+ "spearman_shap_iv": 0.7,
+ "ornek_ret": {
+  "indeks": 40,
+  "y": 1,
+  "p": 0.3123126548692809,
+  "skor": 509.8981115825372,
+  "x": {
+   "Kredi kullanım oranı": 0.965,
+   "Yaş": 32.0,
+   "30-59 gün gecikme": 0.0,
+   "Borç oranı": 0.765,
+   "Aylık gelir": 1750.0,
+   "90+ gün gecikme": 0.0,
+   "Gayrimenkul kredisi": 1.0,
+   "60-89 gün gecikme": 2.0,
+   "Bakmakla yükümlü kişi": 1.0
+  },
+  "shap": {
+   "Kredi kullanım oranı": 0.9199,
+   "Yaş": 0.2561,
+   "30-59 gün gecikme": -0.144,
+   "Borç oranı": 0.5066,
+   "Aylık gelir": 0.041,
+   "90+ gün gecikme": -0.0794,
+   "Gayrimenkul kredisi": -0.1243,
+   "60-89 gün gecikme": 1.1205,
+   "Bakmakla yükümlü kişi": 0.0298
+  },
+  "taban": -3.315527848559344,
+  "puanlar": {
+   "Kredi kullanım oranı": 44.5,
+   "Yaş": 56.34,
+   "30-59 gün gecikme": 70.38,
+   "Borç oranı": 48.59,
+   "Aylık gelir": 61.41,
+   "90+ gün gecikme": 68.49,
+   "Gayrimenkul kredisi": 66.44,
+   "60-89 gün gecikme": 32.03,
+   "Bakmakla yükümlü kişi": 61.72
+  },
+  "ret_gerekceleri": [
+   [
+    "Kredi kullanım oranı",
+    46.7
+   ],
+   [
+    "60-89 gün gecikme",
+    33.65
+   ],
+   [
+    "Borç oranı",
+    21.63
+   ]
+  ]
+ },
+ "ornek_onay": {
+  "indeks": 1,
+  "y": 0,
+  "p": 0.010839206049993689,
+  "skor": 617.3603575546754,
+  "x": {
+   "Kredi kullanım oranı": 0.092,
+   "Yaş": 76.0,
+   "30-59 gün gecikme": 0.0,
+   "Borç oranı": 0.106,
+   "Aylık gelir": 4700.0,
+   "90+ gün gecikme": 0.0,
+   "Gayrimenkul kredisi": 1.0,
+   "60-89 gün gecikme": 0.0,
+   "Bakmakla yükümlü kişi": 0.0
+  },
+  "shap": {
+   "Kredi kullanım oranı": -0.3839,
+   "Yaş": -0.3939,
+   "30-59 gün gecikme": -0.144,
+   "Borç oranı": 0.0117,
+   "Aylık gelir": -0.0055,
+   "90+ gün gecikme": -0.0794,
+   "Gayrimenkul kredisi": -0.1243,
+   "60-89 gün gecikme": -0.0459,
+   "Bakmakla yükümlü kişi": -0.033
+  }
+ },
+ "tam_shapley": {
+  "koalisyon": 512,
+  "sure_sn": 2.781339645385742,
+  "maks_fark": 5.995204332975845e-15,
+  "v_bos": -3.4281600300962953,
+  "v_tam": -0.7893295094435893,
+  "phi_toplam": 2.6388305206527
+ },
+ "lime_sure_sn": 0.1511843204498291,
+ "lime": {
+  "agirliklar": [
+   [
+    "90+ gün gecikme <= 0.00",
+    -0.1359
+   ],
+   [
+    "30-59 gün gecikme <= 0.00",
+    -0.0772
+   ],
+   [
+    "60-89 gün gecikme > 0.00",
+    0.076
+   ],
+   [
+    "Kredi kullanım oranı > 0.56",
+    0.0676
+   ],
+   [
+    "0.37 < Borç oranı <= 0.86",
+    0.0181
+   ],
+   [
+    "Yaş <= 41.00",
+    0.0152
+   ],
+   [
+    "0.00 < Gayrimenkul kredisi <= 1.00",
+    -0.0079
+   ],
+   [
+    "Aylık gelir <= 3908.00",
+    0.0039
+   ],
+   [
+    "0.00 < Bakmakla yükümlü kişi <= 1.00",
+    0.0016
+   ]
+  ],
+  "R2": 0.7017428820518324,
+  "yerel_tahmin": 0.18098695871552792,
+  "model_tahmini": 0.3123126548692809
+ },
+ "lime_kararlilik": {
+  "jaccard_ort": 1.0,
+  "jaccard_min": 1.0,
+  "agirlik_std_maks": 0.007244954890386096
+ },
+ "shap_sure_tum_test_sn": 0.0528566837310791
+}
