@@ -37,3 +37,13 @@ Kaggle *Give Me Some Credit* (150.000 başvuru, 10 açıklayıcı değişken). A
 |---|---|---|---|---|
 | Ham değişkenli LR | 0.845 | 0.691 | 0.526 | 0.0518 |
 | WoE-LR (skor kartı) | 0.858 | 0.715 | 0.563 | 0.0502 |
+
+## Tez metni
+
+`tez/` klasöründe tezin Word dosyası (`Bitirme_Tezi_Kredi_Skorlama_XAI.docx`) ve kaynağı bulunur.
+Metin `tez/tez.md` dosyasında yazılmıştır; Word dosyası YTÜ DD-050 biçim kurallarına göre şöyle üretilir
+(pandoc ve LibreOffice gerekir):
+
+```bash
+cd tez && python make_ref.py && python build.py
+```
