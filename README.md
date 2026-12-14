@@ -1,0 +1,1 @@
+# Kredi_Skorlama_Bitirme_projesi
