@@ -72,7 +72,7 @@ def main():
                            "WoE-LR (skor kartı)": evaluate(y_tr, woe_lr.predict_proba(X_tr[feats])[:, 1])}
     curves = {"Ham değişkenli LR": (y_te, p_raw, R["basarim"]["Ham değişkenli LR"]["AUC"]),
               "WoE-LR (skor kartı)": (y_te, p_woe, R["basarim"]["WoE-LR (skor kartı)"]["AUC"])}
-    plots.roc(curves); plots.calibration(curves)
+    plots.roc(curves); plots.calibration(curves); plots.roc_calib(curves)
 
     lr = raw_lr[-1]
     coef_raw = pd.Series(lr.coef_[0], index=X_tr.columns)

@@ -113,3 +113,19 @@ def pdp(model, X, features):
         ax.plot(grid, curves.mean(1), color=RED, lw=2, label="Kısmi bağımlılık (ortalama)")
         ax.set_xlabel(f); ax.set_ylabel("Temerrüt olasılığı"); ax.set_ylim(0, 0.4); ax.legend(fontsize=10)
     _save(fig, "pdp.png")
+
+
+def roc_calib(curves: dict):
+    """ROC (a) ve kalibrasyon (b) eğrileri tek şekilde."""
+    plt.rcParams.update({"font.size": 12})
+    fig, (a, b) = plt.subplots(1, 2, figsize=(10, 4.4))
+    for k, (y, p, auc) in curves.items():
+        f, t, _ = roc_curve(y, p); a.plot(f, t, label=f"{k} (AUC = {auc:.3f})")
+        pt, pp = calibration_curve(y, p, n_bins=10, strategy="quantile"); b.plot(pp, pt, "o-", ms=4, label=k)
+    a.plot([0, 1], [0, 1], "k--", lw=0.8)
+    a.set_xlabel("Yanlış pozitif oranı"); a.set_ylabel("Doğru pozitif oranı"); a.legend(loc="lower right", fontsize=10)
+    m = max(b.get_xlim()[1], b.get_ylim()[1]); b.plot([0, m], [0, m], "k--", lw=0.8)
+    b.set_xlabel("Ortalama tahmin edilen olasılık"); b.set_ylabel("Gözlenen temerrüt oranı"); b.legend(fontsize=10)
+    a.set_title("(a) ROC eğrisi", fontsize=12); b.set_title("(b) Kalibrasyon eğrisi", fontsize=12)
+    _save(fig, "roc_kalibrasyon.png")
+    plt.rcParams.update({"font.size": 11})

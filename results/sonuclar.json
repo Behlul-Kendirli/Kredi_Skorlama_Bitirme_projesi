@@ -190,7 +190,7 @@
   "60-89 gün gecikme",
   "Bakmakla yükümlü kişi"
  ],
- "egitim_suresi_sn": 3.8382318019866943,
+ "egitim_suresi_sn": 3.701585531234741,
  "cv_auc": {
   "ham": {
    "0.001": 0.8429057001635345,
@@ -491,13 +491,13 @@
  },
  "tam_shapley": {
   "koalisyon": 512,
-  "sure_sn": 2.781339645385742,
+  "sure_sn": 3.2640652656555176,
   "maks_fark": 5.995204332975845e-15,
   "v_bos": -3.4281600300962953,
   "v_tam": -0.7893295094435893,
   "phi_toplam": 2.6388305206527
  },
- "lime_sure_sn": 0.1511843204498291,
+ "lime_sure_sn": 0.22729277610778809,
  "lime": {
   "agirliklar": [
    [
@@ -546,5 +546,5 @@
   "jaccard_min": 1.0,
   "agirlik_std_maks": 0.007244954890386096
  },
- "shap_sure_tum_test_sn": 0.0528566837310791
+ "shap_sure_tum_test_sn": 0.04114508628845215
 }
